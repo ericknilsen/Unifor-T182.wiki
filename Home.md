@@ -16,6 +16,22 @@
 
 [Aula 01 - Introdução à arquitetura de software](https://docs.google.com/presentation/d/1fIc1NpNALGmdudkGvu3p_IcZ2ST3Iqh53oG1nVPjqCQ/edit?usp=sharing)
 
+Aula 02 - Boas práticas de POO
+
+Aula 03 - Padrões arquiteturais e de integração (Parte 1)
+
+Aula 04 - Padrões arquiteturais e de integração (Parte 2)
+
+Aula 05 - Arquiteturas de aplicações corporativas modernas
+
+Aula 06 - Arquitetura Orientada a Serviços (SOA)
+
+Aula 07 - Construção de componentes de negócio com EJB
+
+Aula 08 - Persistência ORM com JPA
+
+Aula 09 - Aspectos arquiteturais do RUP
+
 
 ### Trabalhos
 
