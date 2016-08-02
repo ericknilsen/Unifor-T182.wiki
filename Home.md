@@ -14,11 +14,13 @@
 
 [Aula 00 - Apresentação da disciplina](https://docs.google.com/presentation/d/1lOHb2MVMxLjx9hnrQqGGyrSOdzJx7h3Z8zVpgkkuh3w/edit?usp=sharing)
 
+[Aula 01 - Introdução à arquitetura de software](https://docs.google.com/presentation/d/1fIc1NpNALGmdudkGvu3p_IcZ2ST3Iqh53oG1nVPjqCQ/edit?usp=sharing)
+
 
 ### Trabalhos
 
-- Artigo 1 - Fundamentos de arquitetura de software
-- Artigo 2 - Atributos para decisões do projeto arquitetural
+- [Artigo 1 - Fundamentos de arquitetura de software](https://drive.google.com/file/d/0B8K4IyiBSlnNYjBBRjRSZGpPdTQ/view?usp=sharing)
+- [Artigo 2 - Atributos para decisões do projeto arquitetural](https://drive.google.com/file/d/0B8K4IyiBSlnNMXdjYVlCNlhRRkU/view?usp=sharing)
 - Seminários
 - Exemplo de documento de arquitetura (SAD)
  
