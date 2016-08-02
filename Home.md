@@ -2,7 +2,7 @@
 
 ### Plano de ensino
 
-### Notas
+### [Notas](https://docs.google.com/spreadsheets/d/1GREV-bpZld8N7-Slnwd3EVZ6Xj6c_jiTyeMYZfBAkr8/edit?usp=sharing)
 
 ### Datas importantes
 - 29/09/2016 - Prova 1
