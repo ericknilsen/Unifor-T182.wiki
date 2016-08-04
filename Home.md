@@ -16,7 +16,7 @@
 
 [Aula 01 - Introdução à arquitetura de software](https://docs.google.com/presentation/d/1fIc1NpNALGmdudkGvu3p_IcZ2ST3Iqh53oG1nVPjqCQ/edit?usp=sharing)
 
-Aula 02 - Boas práticas de POO
+[Aula 02 - Boas práticas de POO](https://docs.google.com/presentation/d/1tujS0JgStZ7K01BhNqEMHKvXrfA3jt3P8F-rvC5uIug/edit?usp=sharing)
 
 Aula 03 - Padrões arquiteturais e de integração (Parte 1)
 
