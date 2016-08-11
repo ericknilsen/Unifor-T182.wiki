@@ -1,6 +1,6 @@
 ## T182 - Projeto e Arquitetura de Software
 
-### Plano de ensino
+### [Plano de ensino](https://drive.google.com/file/d/0B8K4IyiBSlnNRnBwa3owUkRyZ00/view?usp=sharing)
 
 ### [Notas](https://docs.google.com/spreadsheets/d/1GREV-bpZld8N7-Slnwd3EVZ6Xj6c_jiTyeMYZfBAkr8/edit?usp=sharing)
 
