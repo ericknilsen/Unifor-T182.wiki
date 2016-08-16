@@ -36,7 +36,7 @@ Aula 09 - Aspectos arquiteturais do RUP
 ### Trabalhos
 
 - [Artigo 1 - Fundamentos de arquitetura de software](https://drive.google.com/file/d/0B8K4IyiBSlnNYjBBRjRSZGpPdTQ/view?usp=sharing)
-- [Artigo 2 - Atributos para decisões do projeto arquitetural](https://drive.google.com/file/d/0B8K4IyiBSlnNMXdjYVlCNlhRRkU/view?usp=sharing)
+- [Artigo 2 - Ciclo de vida ga gestão em arquitetura de software](https://drive.google.com/file/d/0B8K4IyiBSlnNNjhSeWJQQ08xcWs/view?usp=sharing)
 - Seminários
 - Exemplo de documento de arquitetura (SAD)
  
