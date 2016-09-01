@@ -18,9 +18,9 @@
 
 [Aula 02 - Boas práticas de POO](https://docs.google.com/presentation/d/1tujS0JgStZ7K01BhNqEMHKvXrfA3jt3P8F-rvC5uIug/edit?usp=sharing)
 
-[Aula 03 - Padrões arquiteturais e de integração (Parte 1)](https://docs.google.com/presentation/d/1qtEHs9EMevT4nnFrZaVjUGgqhzhFRPur2p2t1npuyr8/edit?usp=sharing)
+[Aula 03 - Padrões arquiteturais (Parte 1)](https://docs.google.com/presentation/d/1qtEHs9EMevT4nnFrZaVjUGgqhzhFRPur2p2t1npuyr8/edit?usp=sharing)
 
-[Aula 04 - Padrões arquiteturais e de integração (Parte 2)](https://docs.google.com/presentation/d/1Sxb92BFbZRAr4J9_3VXsm11U0erdpiuBVDhew9aHQVs/edit?usp=sharing)
+[Aula 04 - Padrões arquiteturais (Parte 2)](https://docs.google.com/presentation/d/1Sxb92BFbZRAr4J9_3VXsm11U0erdpiuBVDhew9aHQVs/edit?usp=sharing)
 
 Aula 05 - Arquiteturas de aplicações corporativas modernas
 
