@@ -22,7 +22,7 @@
 
 [Aula 04 - Padrões arquiteturais (Parte 2)](https://docs.google.com/presentation/d/1Sxb92BFbZRAr4J9_3VXsm11U0erdpiuBVDhew9aHQVs/edit?usp=sharing)
 
-Aula 05 - Evolução de arquiteturas de aplicações corporativas
+[Aula 05 - Evolução de arquiteturas de aplicações corporativas](https://docs.google.com/presentation/d/1nYOF9561qvUjkTueYzLbTCg46yzwbjW90SNMizk1iMg/edit?usp=sharing)
 
 Aula 06 - Arquitetura Orientada a Serviços (SOA)
 
