@@ -24,7 +24,7 @@
 
 [Aula 05 - Arquiteturas de Aplicações Web](https://docs.google.com/presentation/d/1nYOF9561qvUjkTueYzLbTCg46yzwbjW90SNMizk1iMg/edit?usp=sharing)
 
-Aula 06 - Arquitetura Orientada a Serviços (SOA)
+[Aula 06 - Arquitetura Orientada a Serviços (SOA)](https://docs.google.com/presentation/d/1hy7bgbpQ_mOJtRlxbCPstrm5zOJZvlShLH3_e9DrXYg/edit?usp=sharing)
 
 Aula 07 - Construção de componentes de negócio com EJB
 
