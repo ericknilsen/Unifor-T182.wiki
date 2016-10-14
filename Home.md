@@ -26,7 +26,7 @@
 
 [Aula 06 - Arquitetura Orientada a Serviços (SOA)](https://docs.google.com/presentation/d/1hy7bgbpQ_mOJtRlxbCPstrm5zOJZvlShLH3_e9DrXYg/edit?usp=sharing)
 
-Aula 07 - Construção de componentes de negócio com EJB
+[Aula 07 - Construção de componentes de negócio com EJB](https://docs.google.com/presentation/d/1wiaBCpdIVVL4NSBnJogZK0DiuronsmtARokP2X1wPF4/edit?usp=sharing)
 
 Aula 08 - Persistência ORM com JPA
 
