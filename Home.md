@@ -37,10 +37,9 @@ Aula 09 - Aspectos arquiteturais do RUP
 
 - [Artigo 1 - Fundamentos de arquitetura de software](https://drive.google.com/file/d/0B8K4IyiBSlnNYjBBRjRSZGpPdTQ/view?usp=sharing)
 - [Artigo 2 - Ciclo de vida da gestão em arquitetura de software](https://drive.google.com/file/d/0B8K4IyiBSlnNNjhSeWJQQ08xcWs/view?usp=sharing)
-- Seminários
-- Exemplo de documento de arquitetura (SAD)
- 
+- [Seminários](https://docs.google.com/document/d/1L-RRiCC6hzzNXqFqOWWItLL6nyZ8HcEUksV0JguXUZk/edit?usp=sharing)
 
+ 
 ### Links externos
 
 - [Tecnologias emergentes](https://www.thoughtworks.com/pt/radar)
