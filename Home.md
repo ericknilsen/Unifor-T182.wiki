@@ -7,7 +7,7 @@
 ### Datas importantes
 - 29/09/2016 - Prova 1
 - 29/11/2016 - Seminários
-- 06/12/2016 - Implementação
+- 06/12/2016 - Implementação SPA
 
 
 ### Notas de aulas
