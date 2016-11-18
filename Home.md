@@ -31,8 +31,6 @@
 
 [Aula 08 - Persistência ORM com JPA](https://docs.google.com/presentation/d/1AIWfznunJr8ej04Bqys2OmxfmFXtq9j0DQ29SV2gnCw/edit?usp=sharing)
 
-Aula 09 - Aspectos arquiteturais do RUP
-
 
 ### Trabalhos
 
